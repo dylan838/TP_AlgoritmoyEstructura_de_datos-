@@ -1,0 +1,29 @@
+#Ejercicios de Recursividad
+
+Trabajo práctico de algoritmos y estructuras de datos.
+
+#Ejercicios resueltos
+
+#Ejercicio 5: Romano a Decimal
+Se implementa una función recursiva que convierte un número romano en su equivalente decimal.
+
+ Se analiza cada par de caracteres.
+ Si el valor actual es menor al siguiente, se resta.
+ En caso contrario, se suma.
+
+
+
+#Ejercicio 22: Mochila Jedi
+Se implementa una función recursiva que permite:
+
+ Buscar un sable de luz dentro de una mochila.
+ Determinar si existe.
+ Contar cuántos objetos se revisaron antes de encontrarlo.
+
+
+
+
+#Autor
+ Dylan Arellano 
+ #gmail: dylanarellano838@gmail.com
+ #estoy atento a su devolucion profe , saludos 
